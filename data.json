@@ -11,25 +11,25 @@
     {
       "header": "Portfolio",
       "links": [
-        { "id": "portfolio-link", "name": "My Portfolio", "url": "https://portfolio.lvsh.qzz.io/" }
+        { "id": "portfolio-link", "name": "My Portfolio", "url": "https://laavesh.is-a.dev/" }
       ]
     },
     {
       "header": "Projects",
       "links": [
         { "id": "eventopia", "name": "Eventopia", "url": "https://eventopia.in/" },
-        { "id": "redanelevators", "name": "Redan Elevators", "url": "https://www.redanelevators.com/" }
+        { "id": "redanelevators", "name": "Redan Elevators", "url": "https://redan-elevators-redan-projects.vercel.app/" }
       ]
     },
     {
       "header": "Utility",
       "links": [
-        { "id": "homelab-website", "name": "Homelab Dashboard", "url": "https://home.lvsh.qzz.io/" },
+        { "id": "homelab-website", "name": "Homelab Dashboard", "url": "https://homelab-website-fawn.vercel.app/" },
 
-        { "id": "clipboard-link", "name": "Clipboard", "url": "https://clip.lvsh.qzz.io/" },
-        { "id": "shortener-link", "name": "Link Shortener", "url": "https://short.lvsh.qzz.io/" },
-        { "id": "qr-link", "name": "QR Generator", "url": "https://qr.lvsh.qzz.io/" },
-        { "id": "notepad-link", "name": "Notepad", "url": "https://note.lvsh.qzz.io/" }
+        { "id": "clipboard-link", "name": "Clipboard", "url": "https://shortlink-iota.vercel.app/" },
+        { "id": "shortener-link", "name": "Link Shortener", "url": "https://shorten-pink.vercel.app/" },
+        { "id": "qr-link", "name": "QR Generator", "url": "https://aviiciii.github.io/qr/" },
+        { "id": "notepad-link", "name": "Notepad", "url": "https://note.eventopia.in/" }
       ]
     },
     {
