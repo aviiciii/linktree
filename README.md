@@ -11,9 +11,7 @@ This is a custom-made linktree website that allows you to showcase and organize 
 
 ## Technologies Used
 
-- HTML5
-- CSS3
-- JavaScript
+- HTML5 + CSS3 in a single `index.html` (no external requests, no JS framework)
 
 ## Getting Started
 
@@ -21,7 +19,7 @@ To use Personal Linktree for yourself, follow these steps:
 
 1. Clone the repository or download the source code to your local machine.
 2. Open the project folder in your preferred code editor.
-3. Customize the HTML and CSS files to add your own links and information.
+3. Edit `index.html` to add your own links and information.
 4. Replace the default profile picture with your own image.
 5. Open the `index.html` file in a web browser to view your personal linktree.
 
@@ -29,7 +27,8 @@ To use Personal Linktree for yourself, follow these steps:
 
 - Update the profile picture: Replace the image file in the `img` folder with your own profile picture. Make sure to maintain the same file name and format.
 - Modify the links: Open the `index.html` file and update the links in the HTML code. Replace the example URLs with your own URLs.
-- Customize the design: Open the `style.css` file to modify the CSS styles and customize the look and feel of the linktree.
+- Customize the design: Edit the `<style>` block in `index.html`.
+- Keep images small: the logo is shown at 100px, so a 200×200 WebP is enough.
 
 ## Contribution
 

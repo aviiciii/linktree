@@ -1,48 +1,108 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>~ / links</title>
-    <link rel="stylesheet" href="style.css">
-
-    <link rel="icon" href="img/favicon.webp" type="image/webp">
-    <meta name="description" content="Aviiciii's Linktree">
-    <meta name="author" content="aviiciii">
-    <meta name="keywords" content="aviiciii, linktree, portfolio, developer, links, social, utility, pages">
-    <meta property="og:title" content="~ / links">
-    <meta property="og:description" content="Aviiciii's Linktree">
-    <meta property="og:image" content="https://lvsh.eventopia.in/img/og.webp">
-    <meta property="og:type" content="website">
-    <meta property="og:url" content="https://lvsh.eventopia.in/">
-    <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="~ / links">
-    <meta name="twitter:description" content="Aviiciii's Linktree">
-    <meta name="twitter:image" content="https://lvsh.eventopia.in/img/og.webp">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>~ / links</title>
+<meta name="description" content="Aviiciii's Linktree">
+<link rel="preload" href="fonts/vt323.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="icon" href="img/favicon.webp" type="image/webp">
+<meta property="og:title" content="~ / links">
+<meta property="og:description" content="Aviiciii's Linktree">
+<meta property="og:image" content="https://lvsh.eventopia.in/img/og.webp">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://lvsh.eventopia.in/">
+<meta name="twitter:card" content="summary_large_image">
+<style>
+@font-face{font-family:VT323;font-display:swap;src:url(fonts/vt323.woff2) format("woff2")}
+*{box-sizing:border-box;-webkit-user-drag:none;user-select:none}
+body{background:#fcf7e9;color:#1f1f1f;font:16px/1.5 VT323,monospace;margin:0}
+h1,h2,p{margin:0}
+header{margin-top:4%;display:flex;flex-direction:column;align-items:center;color:#4e4e4f}
+.logo{border-radius:50%}
+h1{font-size:2rem;margin:12px 0 4px}
+header p{font-size:1.3rem}
+.socials{list-style:none;display:flex;gap:14px;margin:20px 0;padding:0}
+.socials img{transition:transform .2s ease-in-out}
+.socials img:hover{transform:scale(1.1)}
+section{display:flex;flex-direction:column;align-items:center;gap:18px;margin:20px 0}
+h2{font-size:1.2rem;letter-spacing:3px;margin:20px 0 2px}
+section a{display:flex;justify-content:center;width:min(700px,80vw);padding:10px;border-radius:2px;outline:1.5px dashed;text-decoration:none;color:inherit;font-size:1.4rem;letter-spacing:.8px;transition:background-color .3s ease,transform .2s ease;user-select:text}
+section a:hover{background:#efe7d2;outline-style:solid;transform:scale(1.03)}
+section a:focus{outline-style:solid;outline-offset:3px}
+footer{text-align:center;margin:60px 0 20px;font-size:.8rem;letter-spacing:1px}
+@media (max-width:800px){.logo{margin-top:20px;width:80px;height:80px}h1{font-size:1.8rem}header p{font-size:1.1rem}section a{width:76vw;font-size:1rem;letter-spacing:1px}}
+</style>
 </head>
-
 <body>
-    <section id="about" class="about">
-        <div class="logo">
-            <img class="logo" src="img/logo.webp" alt="logo">
-        </div>
-        <div class="name">
-            <h1>aviiciii</h1>
-        </div>
-        <div class="description">
-            <p>Software Engineer</p>
-        </div>
-        <div id="socials" class="socials"></div>
-    </section>
-
-    <section id="links"></section>
-
-    <section id="footer">
-        <footer> 
-            <p>&copy; Copyright <span id="copyright"></span>, aviiciii</p>
-        </footer>
-    </section>
-
-    <script src="script.js"></script>
+<header>
+<img class="logo" src="img/logo.webp" width="100" height="100" alt="logo">
+<h1>aviiciii</h1>
+<p>Software Engineer</p>
+<ul class="socials">
+<li><a href="https://github.com/aviiciii" target="_blank"><img src="data:image/webp;base64,UklGRs4DAABXRUJQVlA4TMIDAAAvMUAMECemoG0bxvxptzsQIhC0bdvUnU5Pj78YomWGgcAkAFEm
+RESb2EQkJAHCiBwYcuAzJTAusYgyAZLYQO3WtuONdoZ36j5FknZs27Zt27ZtW8U4HNapw/OfPffz
+5M6L7xH9nwD8T2uzjt/3R6LRiO/+8ZmF/wCx8HGCphOPForMZG2pJTuf7Zs1QHM4tYGz9j/vJGs3
+uzIwJUxWrCyA6cLVVWRosirXebJqIhRO/kieFUo8lWxbb4NS28Z2fnAr6BGibzCUDwkw1COtUj8/
+lCCDRa8Z9qbhquSbHGQ09x0rhLnz9BUBPRuaPp0Yks6Ic1+bf5YAJQGeNTWFbYMB3CLJ5NWySSdf
+Bltbgy9PjO92h/qzAIa0c5KJrDDXA0AzF8y91sk0Wy7OWscQAGxiyGW0hVU2AA4yC+j+NPl215g+
+OTl9xu6tTN1yA+Vs0dk/cZOBqOVEALB0pLIB2MthsrsFQBnrdZjCGiFbyApIAxwApWP4RmKp4gLZ
+Y66U3eQiNdt4VoI1fCDREp0FshO8oOY2t8q0aLxAN4vPIHW3JEeqmcWaLAlecLruBPfJdvM6FD/j
+EtkBHtPd40xZJcepWsybstm8qwtygMSeSAhV/fldNoh+XSOLJSVshOou/CUrYYMuSqdEMG5VNZSf
+ZYKdsm91kUgk0kj2VDWHHT/+RCKR359ljRxVphUgT7vDjaqu8bBX0zSt6xg26ILctOvyk4pgfSd/
+5ajp18nWukDF40u7t9Cvu8c3R1dNGta3LO8Vr1hV5L3jGa1r/2GTVx99zTu6EzwC+YBWXstLr+sb
+hvMgP8Jjupl8Y4DRLaxZnmvOu6eV4W4wfMvpusJETAMOdrwcAQypJltvbBvfu9SZ5e03bd/DOHnb
+C8OiWDxfh0dcDwTJ2FLAtvA9zccfjIPJjXwA6QJ+Aca0kInZANBrVcDozwI3TH/lfJmo5XRgHsno
+smyI8mUxnuqtaeWbY6k5MD2Df4UMm+mzw/KZX1OUH4J0FWuzzTj83ABDV4hbgRWsmPSijW0drHHK
+LN+5zMx2BoQRJjM6DFl1PN/DAtzkVhiu5V0Tw6OcCLNn+aMYEzooH2o0hHVGJT94GqbFB1ZrGHyt
+JqlzGQnGDbRqvhfm4A7xfSmkJEySMncFg26k2yPE38PUDf/DYA+k76lgxw6nGufODr53Q6U4S/qm
+WtKzTPWRpwUUTwqRvrXprPWRwYlQ79pUQ5IH5wzwuFyeAXMOkeTfDQIZFQseJGg6fn++QOYLph+7
+62uMRhu/3zk2PR//0w==" width="30" height="30" alt="GitHub"></a></li>
+<li><a href="https://www.linkedin.com/in/laavesh/" target="_blank"><img src="data:image/webp;base64,UklGRmgBAABXRUJQVlA4TFsBAAAvMUAMEGDktm0k/v/bTYzJ7DOnCLmybZu2Na9t25FtZFaqyP4E
+27Zt27Zt+95n++0xAejG0pDryFdf7UkhtyM+fkLpM9fdsPEfo54pYYIMVWH8or0XIyAOldJB2158
+BJIVRfBmL94D+Yo8eLcXXSCzkgZ690LXT4xGpoRxMdCI8Y/JXhAH76H0gzfaL3ERFr3x1b4sKuhW
+WoTQPELIIoTmEcLBSYE193754FATD/wJxAghiLEIcAO9F8HYEtQ2qAUwCeBUNFsyOAnTFG4RQD++
+PYAL7qjn5hUs4xrzBzQQQCk1lyBvTJAwLCin7xeGxdSGYkHP7oj77j/lMcpK3fvjTiGFDmkBflPs
+fIHVB1adUFA3RMUX0MsIHyN94B2JhhHYGlIKetGqDyQ1FMDtkHtgWDAG2w1e8H3IP8BZ4AS/GwQw
+BIBqgH9ZWqRBuphPzCGEzCfmGvOJueUpAgA=" width="30" height="30" alt="LinkedIn"></a></li>
+<li><a href="https://www.instagram.com/llvssh/" target="_blank"><img src="data:image/webp;base64,UklGRtQCAABXRUJQVlA4TMgCAAAvMUAMEBekIG0DJv5t72iIYNC2keTgObPPHYNLDwZs4iMSZQyA
+hAWIGBzAD16wiI0kg1xAgBcwWIYvZMkF8AECBAgQ2ADZtm2rbbNNVwqTqYkpzMzMWOY2zIzG1gru
+X48k35vCc0T/JwD/ua3LZ7dUeHu61JyLf5svcNNrqz7D+FCVBwo9oeE407U2/Bm+E1CuvWfaa7XN
+dw4obbskedH+gRsWrYwLqL3g8wstwWazZQ5BMQmAxAgXzc5Y+VJCPDUzKF6KoGFGIlfv4OqpYZyu
+DlSYXfD5BUBKCq3R5s+qZ20XJC/apDnnH5le6Qh4PIHO1xk+zjlhV472jXcTOizzJu/4VZO1R+vL
+CBCZ2U0kdmbCQPSK1ru50PqyCKWfafmpBMVXVswNAKqf7iKI3jA+VOXxhIbjvIkiev8UAwBZm5xA
+WZLvBEy190yWYorrCoJM69jgOwcsHR+4irwMA/LGuYImxgVsagk24A3H5P1kB5Y4BNsjXEAXv8u7
+pB9nrLQX4gkCvJB3TwGDwp6gAcE7eVkZOn9D52955/TjjJX2QjxBgGfyVtmJJQ7bG+UCuvlD3iBf
+o4VxzY6eZBPesl+en+k8bPG9w8rxkevI/0WvPKxyEr40P2hm+kemKjDNH1AQebyPoi7NxEhYiPBo
+kqkaxO4fQyowz6tieDdouVaOkmvOQolzjVdRoHnxxDCOFxqB2DV/OtUgf5X3U3mwzJ9+4M98KIJz
+/pGZN51BIYJdb3/xcdYJZcCrL7S5GoZ1bllqVoBv4OepYZz86PfCZh6zdrIUOGCnHbnd3IfGrNkZ
+K9HHs3w1+efsQYgnZkschvuIZ126PL37nIcujHLBrJlxDYVHVHxYAD3JRjNs8r0D7t59Q56x1+OC
+4yPXYOlN84MG5fpHpsqtUJtmYiQsVIjwaJKpGtj1bvAFrpUjx+bFE0OFcbzQiP9c" width="30" height="30" alt="Instagram"></a></li>
+</ul>
+</header>
+<main>
+<section>
+<a href="https://laavesh.is-a.dev/" target="_blank">My Portfolio</a>
+</section>
+<section>
+<h2>Projects</h2>
+<a href="https://eventopia.in/" target="_blank">Eventopia</a>
+<a href="https://redan-elevators-redan-projects.vercel.app/" target="_blank">Redan Elevators</a>
+</section>
+<section>
+<h2>Utility</h2>
+<a href="https://homelab-website-fawn.vercel.app/" target="_blank">Homelab Dashboard</a>
+<a href="https://shortlink-iota.vercel.app/" target="_blank">Clipboard</a>
+<a href="https://shorten-pink.vercel.app/" target="_blank">Link Shortener</a>
+<a href="https://aviiciii.github.io/qr/" target="_blank">QR Generator</a>
+<a href="https://note.eventopia.in/" target="_blank">Notepad</a>
+</section>
+<section>
+<h2>Pages</h2>
+<a href="https://aviiciii.github.io/webpage/" target="_blank">First Webpage</a>
+<a href="https://aviiciii.github.io/google_search/" target="_blank">Google Replica</a>
+</section>
+</main>
+<footer>&copy; Copyright <span id="y">2026</span>, aviiciii<script>document.getElementById("y").textContent=new Date().getFullYear()</script></footer>
 </body>
 </html>
